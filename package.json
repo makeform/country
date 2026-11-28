@@ -1,15 +1,13 @@
 {
   "name": "@makeform/country",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "",
   "scripts": {},
   "keywords": [],
   "author": "zbryikt",
   "license": "MIT",
-  "dependencies": {
-    "@plotdb/srcbuild": "^0.0.71"
-  },
   "devDependencies": {
+    "@plotdb/srcbuild": "^0.0.71",
     "cheerio": "^1.0.0",
     "fedep": "^1.7.6",
     "fs-extra": "^11.3.0"
